@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ARGOSECURITY — безопасность для портов, объектов и бизнеса</title>
+  <meta name="description" content="ARGOSECURITY — оператор комплексной безопасности: охрана портов и флота, физическая охрана объектов, проектирование систем, мониторинг 24/7, цифровая безопасность и аудит.">
+  <meta name="theme-color" content="#040d18">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ARGOSECURITY — ваш надёжный щит в любых условиях">
+  <meta property="og:description" content="Современные решения для защиты, которые всегда на страже: море, объект и цифра в одном периметре.">
+  <meta property="og:image" content="assets/og-cover.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/geologica-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/hero-ref-1600.webp" imagesrcset="assets/hero-ref-960.webp 960w, assets/hero-ref-1600.webp 1600w, assets/hero-ref-2400.webp 2400w" imagesizes="100vw" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body id="top" class="page-home">
+    <svg class="svg-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.6l4.4 4.4L19 7.4"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M12 7.6v5.2"/><path d="M12 16.3v.2"/></symbol>
+    <symbol id="i-anchor" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.2"/><path d="M12 7.2V21M8 11.5h8M4 14.2c1 4 4.2 6.8 8 6.8s7-2.8 8-6.8"/></symbol>
+    <symbol id="i-shield-user" viewBox="0 0 24 24"><path d="M12 3.2 19 6v5.4c0 4.3-2.8 7.9-7 9.4-4.2-1.5-7-5.1-7-9.4V6l7-2.8Z"/><circle cx="12" cy="10.4" r="2.1"/><path d="M8.2 16.4c.7-1.7 2.1-2.6 3.8-2.6s3.1.9 3.8 2.6"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><rect x="3" y="7" width="12.5" height="10" rx="2.2"/><path d="M15.5 10.6 21 7.5v9l-5.5-3.1"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12.5" rx="2"/><path d="M8.5 21h7M12 17v4"/><path d="M6.5 11h2.6l1.5-3 2.4 6 1.6-3h2.9"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.4"/><path d="M8.2 10.5V7.8a3.8 3.8 0 0 1 7.6 0v2.7M12 14.4v2.4"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="5" y="4.4" width="14" height="16.4" rx="2.2"/><path d="M9 4.2V3.2c0-.5.4-.9.9-.9h4.2c.5 0 .9.4.9.9v1"/><path d="M8.8 12.6l2.2 2.2 4.2-4.6"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M15.2 8.8l-1.9 4.5-4.5 1.9 1.9-4.5 4.5-1.9Z"/><path d="M12 2.6v1.8M12 19.6v1.8M2.6 12h1.8M19.6 12h1.8"/></symbol>
+    <symbol id="i-shield-bolt" viewBox="0 0 24 24"><path d="M12 3.2 19 6v5.4c0 4.3-2.8 7.9-7 9.4-4.2-1.5-7-5.1-7-9.4V6l7-2.8Z"/><path d="M12.7 7.8 9.8 12.5h2.4l-.8 3.7 3-4.7h-2.4l.7-3.7Z"/></symbol>
+    <symbol id="i-waves" viewBox="0 0 24 24"><path d="M2.8 8.4c1.6 0 1.6-1.8 3.2-1.8s1.6 1.8 3.2 1.8 1.6-1.8 3.2-1.8 1.6 1.8 3.2 1.8 1.6-1.8 3.2-1.8 1.6 1.8 3.2 1.8"/><path d="M2.8 13.2c1.6 0 1.6-1.8 3.2-1.8s1.6 1.8 3.2 1.8 1.6-1.8 3.2-1.8 1.6 1.8 3.2 1.8 1.6-1.8 3.2-1.8 1.6 1.8 3.2 1.8"/><path d="M2.8 18c1.6 0 1.6-1.8 3.2-1.8s1.6 1.8 3.2 1.8 1.6-1.8 3.2-1.8 1.6 1.8 3.2 1.8 1.6-1.8 3.2-1.8 1.6 1.8 3.2 1.8"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4.7 17.2a8.4 8.4 0 1 1 14.6 0"/><path d="M12 13l3.6-3.4"/><circle cx="12" cy="13" r="1.3" fill="currentColor" stroke="none"/><path d="M7.5 20.4h9"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M21.5 16.9v2.9a2 2 0 0 1-2.2 2 19.6 19.6 0 0 1-8.5-3 19.3 19.3 0 0 1-6-6 19.6 19.6 0 0 1-3-8.6 2 2 0 0 1 2-2.1h2.9a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.4 2.1L7.8 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.4 1.8.6 2.8.7a2 2 0 0 1 1.6 2Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.8" y="5" width="18.4" height="14" rx="2.4"/><path d="M3.4 7.2 12 13l8.6-5.8"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.2s7-5.7 7-11.2a7 7 0 1 0-14 0c0 5.5 7 11.2 7 11.2Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M12 7.4V12l3.2 2"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="ARGOSECURITY — на главную">
+        <svg class="logo__mark" viewBox="0 0 44 44" aria-hidden="true" focusable="false">
+          <path d="M22 2.5 43.5 41.5H32.9L22 19.3 11.1 41.5H.5L22 2.5Z" fill="currentColor"/>
+          <path d="M22 28.4 32 34.2V41.5L22 35.7 12 41.5V34.2L22 28.4Z" fill="#EDF6FF"/>
+        </svg>
+        <span class="logo__word"><span class="logo__argo">ARGO</span><span class="logo__sec">SECURITY</span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="about.html">О компании</a>
+        <a href="solutions.html">Решения</a>
+        <a href="advantages.html">Преимущества</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+
+      <a class="btn btn--outline btn--pill site-header__cta" href="contacts.html">
+        Связаться с нами
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+        <span class="nav-toggle__box" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true" inert>
+    <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+      <a href="index.html" class="is-current" aria-current="page"><span>Главная</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="about.html"><span>О компании</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="solutions.html"><span>Решения</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="cases.html"><span>Кейсы</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="advantages.html"><span>Преимущества</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="contacts.html"><span>Контакты</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a class="mobile-menu__contact" href="tel:+79000000000">+7 (900) 000-00-00</a>
+      <a class="mobile-menu__contact" href="mailto:hello@argosecurity.example">hello@argosecurity.example</a>
+      <p>Оперативный штаб — круглосуточно</p>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ================= HERO: СЛАЙДЕР С РЕФЕРЕНСНЫМ ПЕРВЫМ СЛАЙДОМ ================= -->
+    <!-- impeccable-disable-next-line cramped-padding -- полноэкранный фон hero задуман во всю ширину и высоту секции, текст внутри имеет собственные отступы -->
+    <section class="hero hero--ref" id="hero" data-slide="0" aria-roledescription="карусель" aria-label="Ключевые направления ARGOSECURITY">
+      <div class="hero__media" aria-hidden="true">
+        <div class="hero__bg is-active" data-slide-bg="0">
+          <picture>
+            <source type="image/webp" srcset="assets/hero-ref-960.webp 960w, assets/hero-ref-1600.webp 1600w, assets/hero-ref-2400.webp 2400w" sizes="100vw">
+            <img src="assets/hero-ref.jpg" width="1672" height="941" alt="" fetchpriority="high" decoding="async">
+          </picture>
+        </div>
+        <div class="hero__bg" data-slide-bg="1">
+          <picture>
+            <source type="image/webp" srcset="assets/hero-port-960.webp 960w, assets/hero-port-1600.webp 1600w, assets/hero-port-2400.webp 2400w" sizes="100vw">
+            <img src="assets/hero-port.jpg" width="2400" height="1350" alt="" loading="eager" fetchpriority="low" decoding="async">
+          </picture>
+        </div>
+        <div class="hero__bg" data-slide-bg="2">
+          <picture>
+            <source type="image/webp" srcset="assets/hero-hq-960.webp 960w, assets/hero-hq-1600.webp 1600w, assets/hero-hq-2400.webp 2400w" sizes="100vw">
+            <img src="assets/hero-hq.jpg" width="2400" height="1350" alt="" loading="eager" fetchpriority="low" decoding="async">
+          </picture>
+        </div>
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <div class="container hero__slides">
+
+          <article class="hero__slide is-active" data-slide="0" role="group" aria-roledescription="слайд" aria-label="Слайд 1 из 3: Шторм">
+            <h1 class="hero__title"><span class="hero__title-strong">ARGOSECURITY —</span><span class="hero__title-soft">ваш надёжный щит<br>в любых условиях</span></h1>
+            <p class="hero__sub">Современные решения для защиты,<br>которые всегда на страже</p>
+            <div class="hero__actions">
+              <a class="btn btn--primary btn--lg hero__cta" href="about.html">Узнать больше <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="hero__slide" data-slide="1" role="group" aria-roledescription="слайд" aria-label="Слайд 2 из 3: Порт" inert>
+            <h2 class="hero__title"><span class="hero__title-strong">Порт под контролем —</span><span class="hero__title-soft">от причала до периметра</span></h2>
+            <p class="hero__sub">Досмотр, доступ и наблюдение в одном контуре —<br>без остановки терминала</p>
+            <div class="hero__actions">
+              <a class="btn btn--primary btn--lg hero__cta" href="solutions.html#port">Решения для порта <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="hero__slide" data-slide="2" role="group" aria-roledescription="слайд" aria-label="Слайд 3 из 3: Штаб" inert>
+            <h2 class="hero__title"><span class="hero__title-strong">Один штаб —</span><span class="hero__title-soft">вся картина риска</span></h2>
+            <p class="hero__sub">Мониторинг 24/7, мобильные группы и цифровая защита<br>в едином окне</p>
+            <div class="hero__actions">
+              <a class="btn btn--primary btn--lg hero__cta" href="advantages.html#console">Как работает штаб <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="hero__foot">
+        <div class="hero__bars" role="group" aria-label="Переключение слайдов">
+          <button class="hero-bar is-active" type="button" data-slide-to="0" aria-label="Слайд 1: Шторм" aria-current="true">
+            <span class="hero-bar__track"><span class="hero-bar__fill"></span></span>
+          </button>
+          <button class="hero-bar" type="button" data-slide-to="1" aria-label="Слайд 2: Порт">
+            <span class="hero-bar__track"><span class="hero-bar__fill"></span></span>
+          </button>
+          <button class="hero-bar" type="button" data-slide-to="2" aria-label="Слайд 3: Штаб">
+            <span class="hero-bar__track"><span class="hero-bar__fill"></span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= БЕГУЩАЯ СТРОКА ФАКТОВ ================= -->
+    <section class="signal-band" aria-label="Ключевые показатели работы">
+      <div class="container">
+        <ul class="signal-band__list">
+          <li><span class="pulse" aria-hidden="true"></span>Оперативный штаб 24/7</li>
+          <li>Реакция мобильных групп — от 4 минут</li>
+          <li>9 регионов присутствия</li>
+          <li>Один договор на все контуры</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= О КОМПАНИИ: АНОНС ================= -->
+    <section class="section about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about__grid">
+          <h2 class="section__title" id="about-title" data-reveal>Защита, которая работает, когда наступает худшее</h2>
+          <div class="about__copy" data-reveal style="--d:.08s">
+            <p class="about__lead">ARGOSECURITY проектирует и обслуживает системы безопасности для портов, флота, промышленных площадок и распределённых сетей. Мы соединяем людей на объекте, инженерию и мониторинг в один управляемый периметр.</p>
+            <p>Вместо разрозненных постов, камер и подрядчиков вы получаете один оперативный штаб, прозрачные SLA и понятную картину риска — от входной группы до цифрового контура.</p>
+            <p class="about__more"><a class="text-link" href="about.html">Подробнее о компании <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+          </div>
+        </div>
+
+        <div class="about__principles">
+          <article class="principle" data-reveal>
+            <span class="principle__num">01</span>
+            <h3>Видим цель</h3>
+            <p>Начинаем с модели угроз и экономики потерь, а не с прайса на камеры и посты. Каждое решение объясняем цифрами риска.</p>
+          </article>
+          <article class="principle" data-reveal style="--d:.08s">
+            <span class="principle__num">02</span>
+            <h3>Держим периметр</h3>
+            <p>Люди, техника и процедуры работают по одному регламенту — на берегу, в порту, на площадке и в сети.</p>
+          </article>
+          <article class="principle" data-reveal style="--d:.16s">
+            <span class="principle__num">03</span>
+            <h3>Отвечаем за результат</h3>
+            <p>Фиксируем время реакции и метрики в договоре. Разбираем каждый инцидент и показываем, что изменилось.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= РЕШЕНИЯ: АНОНС ================= -->
+    <section class="section home-solutions" aria-labelledby="hs-title">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" id="hs-title" data-reveal>Решения, собранные в один периметр</h2>
+          <p class="section__intro" data-reveal style="--d:.08s">Шесть направлений работают как отдельные модули и усиливают друг друга в связке. Выберите направление, чтобы посмотреть детали.</p>
+        </div>
+
+        <ul class="sol-rows">
+          <li data-reveal>
+            <a class="sol-row" href="solutions.html#port">
+              <span class="sol-row__num">01</span>
+              <span class="sol-row__icon"><svg class="icon" aria-hidden="true"><use href="#i-anchor"/></svg></span>
+              <span class="sol-row__body">
+                <span class="sol-row__title">Морская и портовая безопасность</span>
+                <span class="sol-row__desc">Режим терминала, досмотр судов, охрана акватории и сопровождение рейсов.</span>
+              </span>
+              <span class="sol-row__thumb" aria-hidden="true"><img src="assets/service-port.webp" width="1400" height="1000" loading="lazy" decoding="async" alt=""></span>
+              <span class="sol-row__go" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </a>
+          </li>
+          <li data-reveal style="--d:0.05s">
+            <a class="sol-row" href="solutions.html#guard">
+              <span class="sol-row__num">02</span>
+              <span class="sol-row__icon"><svg class="icon" aria-hidden="true"><use href="#i-shield-user"/></svg></span>
+              <span class="sol-row__body">
+                <span class="sol-row__title">Физическая охрана объектов</span>
+                <span class="sol-row__desc">Стационарные посты, патрули, КПП и экипажи быстрого реагирования.</span>
+              </span>
+              <span class="sol-row__thumb" aria-hidden="true"><img src="assets/service-guard.webp" width="1400" height="1000" loading="lazy" decoding="async" alt=""></span>
+              <span class="sol-row__go" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </a>
+          </li>
+          <li data-reveal style="--d:0.10s">
+            <a class="sol-row" href="solutions.html#systems">
+              <span class="sol-row__num">03</span>
+              <span class="sol-row__icon"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg></span>
+              <span class="sol-row__body">
+                <span class="sol-row__title">Проектирование систем безопасности</span>
+                <span class="sol-row__desc">Обследование, проект и запуск видеонаблюдения, СКУД и сигнализации.</span>
+              </span>
+              <span class="sol-row__thumb" aria-hidden="true"><img src="assets/service-systems.webp" width="1400" height="1000" loading="lazy" decoding="async" alt=""></span>
+              <span class="sol-row__go" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </a>
+          </li>
+          <li data-reveal style="--d:0.15s">
+            <a class="sol-row" href="solutions.html#monitoring">
+              <span class="sol-row__num">04</span>
+              <span class="sol-row__icon"><svg class="icon" aria-hidden="true"><use href="#i-monitor"/></svg></span>
+              <span class="sol-row__body">
+                <span class="sol-row__title">Мониторинг и реагирование 24/7</span>
+                <span class="sol-row__desc">Оперативный штаб 24/7, проверка тревог и мобильные группы на выезде.</span>
+              </span>
+              <span class="sol-row__thumb" aria-hidden="true"><img src="assets/service-monitoring.webp" width="1400" height="1000" loading="lazy" decoding="async" alt=""></span>
+              <span class="sol-row__go" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </a>
+          </li>
+          <li data-reveal style="--d:0.20s">
+            <a class="sol-row" href="solutions.html#digital">
+              <span class="sol-row__num">05</span>
+              <span class="sol-row__icon"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg></span>
+              <span class="sol-row__body">
+                <span class="sol-row__title">Корпоративная и цифровая безопасность</span>
+                <span class="sol-row__desc">Аудит доступов, SOC-мониторинг и защита корпоративного контура.</span>
+              </span>
+              <span class="sol-row__thumb" aria-hidden="true"><img src="assets/service-digital.webp" width="1400" height="1000" loading="lazy" decoding="async" alt=""></span>
+              <span class="sol-row__go" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </a>
+          </li>
+          <li data-reveal style="--d:0.25s">
+            <a class="sol-row" href="solutions.html#audit">
+              <span class="sol-row__num">06</span>
+              <span class="sol-row__icon"><svg class="icon" aria-hidden="true"><use href="#i-clipboard"/></svg></span>
+              <span class="sol-row__body">
+                <span class="sol-row__title">Аудит, обучение и комплаенс</span>
+                <span class="sol-row__desc">Экспресс-аудит, порядок в документах, учения и аттестация персонала.</span>
+              </span>
+              <span class="sol-row__thumb" aria-hidden="true"><img src="assets/service-audit.webp" width="1400" height="1000" loading="lazy" decoding="async" alt=""></span>
+              <span class="sol-row__go" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="home-solutions__foot" data-reveal>
+          <a class="btn btn--outline" href="solutions.html">Все решения подробно <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= КЕЙСЫ: АНОНС ================= -->
+    <section class="section cases home-cases" aria-labelledby="hc-title">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" id="hc-title" data-reveal>Кейсы, которые можно измерить</h2>
+          <p class="section__intro" data-reveal style="--d:.08s">Три проекта из портовой, медицинской и корпоративной практики. Названия клиентов скрыты по NDA, цифры — из отчётов по проектам.</p>
+        </div>
+
+        <div class="cases__grid">
+          <article class="case case--link" data-reveal>
+            <div class="case__media">
+              <img src="assets/case-port.webp" width="1400" height="1000" loading="lazy" decoding="async" alt="">
+              <span class="case__tag">Порт и флот</span>
+            </div>
+            <div class="case__body">
+              <h3 class="case__title"><a class="case__title-link" href="cases.html#case-port">Балтийский портовый терминал</a></h3>
+              <p class="case__summary">Режимный контур терминала: КПП, досмотр и видеоконтроль на 14 причалах и в акватории.</p>
+              <dl class="case__metrics">
+                <div><dt>нарушений периметра</dt><dd>−87%</dd></div>
+                <div><dt>средняя реакция</dt><dd>3 мин 40 с</dd></div>
+              </dl>
+              <span class="case__more" aria-hidden="true">Смотреть кейс <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </div>
+          </article>
+
+          <article class="case case--link" data-reveal style="--d:0.08s">
+            <div class="case__media">
+              <img src="assets/case-bldg.webp" width="1400" height="1000" loading="lazy" decoding="async" alt="">
+              <span class="case__tag">Объекты</span>
+            </div>
+            <div class="case__body">
+              <h3 class="case__title"><a class="case__title-link" href="cases.html#case-clinics">Сеть клиник в трёх городах</a></h3>
+              <p class="case__summary">23 медицинских центра под одним мониторингом: пропускной режим, тревожные кнопки и выезды групп.</p>
+              <dl class="case__metrics">
+                <div><dt>объекта в одном контуре</dt><dd>23</dd></div>
+                <div><dt>среднее прибытие группы</dt><dd>5 мин</dd></div>
+              </dl>
+              <span class="case__more" aria-hidden="true">Смотреть кейс <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </div>
+          </article>
+
+          <article class="case case--link" data-reveal style="--d:0.16s">
+            <div class="case__media">
+              <img src="assets/case-cyber.webp" width="1400" height="1000" loading="lazy" decoding="async" alt="">
+              <span class="case__tag">Цифра</span>
+            </div>
+            <div class="case__body">
+              <h3 class="case__title"><a class="case__title-link" href="cases.html#case-digital">Цифровой контур ритейлера</a></h3>
+              <p class="case__summary">SOC 24/7 и защита данных 1 800 рабочих мест: от аудита доступов до реагирования на инциденты.</p>
+              <dl class="case__metrics">
+                <div><dt>рабочих мест</dt><dd>1 800</dd></div>
+                <div><dt>инцидентов закрыто</dt><dd>46</dd></div>
+              </dl>
+              <span class="case__more" aria-hidden="true">Смотреть кейс <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </div>
+          </article>
+        </div>
+
+        <div class="home-cases__foot" data-reveal>
+          <a class="btn btn--outline" href="cases.html">Все 6 кейсов <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ЩИТ В ЦИФРАХ ================= -->
+    <section class="section figures-section" aria-labelledby="figures-title">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" id="figures-title" data-reveal>Щит в цифрах</h2>
+          <p class="section__intro" data-reveal style="--d:.08s">Ключевые показатели, которые фиксируем в договоре и проверяем по ежемесячным отчётам.</p>
+        </div>
+
+        <ul class="figures">
+          <li data-reveal>
+            <strong><span data-count data-to="4">4</span>&nbsp;мин</strong>
+            <p>норматив реакции мобильной группы в зоне обслуживания</p>
+          </li>
+          <li data-reveal style="--d:.08s">
+            <strong><span data-count data-to="24">24</span>/7</strong>
+            <p>оперативный штаб и горячая линия — без выходных</p>
+          </li>
+          <li data-reveal style="--d:.16s">
+            <strong><span data-count data-to="9">9</span></strong>
+            <p>регионов присутствия и собственных мобильных групп</p>
+          </li>
+          <li data-reveal style="--d:.24s">
+            <strong>1</strong>
+            <p>договор на все контуры: люди, техника, мониторинг и цифра</p>
+          </li>
+        </ul>
+
+        <p class="figures-section__more" data-reveal>
+          <a class="text-link" href="advantages.html#console">Посмотреть, как меняется режим работы в шторм <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </p>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band__inner" data-reveal>
+          <svg class="cta-band__waves" viewBox="0 0 900 260" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="cta-band__wave cta-band__wave--1" d="M-900 190 C -750 130 -600 250 -450 190 S -150 130 0 190 S 300 250 450 190 S 750 130 900 190 S 1200 250 1350 190 S 1650 130 1800 190" /><path class="cta-band__wave cta-band__wave--2" d="M-900 225 C -750 180 -600 270 -450 225 S -150 180 0 225 S 300 270 450 225 S 750 180 900 225 S 1200 270 1350 225 S 1650 180 1800 225" /></svg>
+          <div class="cta-band__copy">
+            <h2 id="cta-title">Обсудим ваш периметр</h2>
+            <p>Расскажите, что нужно защитить. Ответим в течение рабочего дня и предложим время для бесплатного экспресс-аудита.</p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="btn btn--primary btn--lg" href="contacts.html">Записаться на аудит <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="cta-band__phone" href="tel:+79000000000">+7 (900) 000-00-00</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="logo" href="index.html" aria-label="ARGOSECURITY — на главную">
+            <svg class="logo__mark" viewBox="0 0 44 44" aria-hidden="true" focusable="false">
+          <path d="M22 2.5 43.5 41.5H32.9L22 19.3 11.1 41.5H.5L22 2.5Z" fill="currentColor"/>
+          <path d="M22 28.4 32 34.2V41.5L22 35.7 12 41.5V34.2L22 28.4Z" fill="#EDF6FF"/>
+        </svg>
+            <span class="logo__word"><span class="logo__argo">ARGO</span><span class="logo__sec">SECURITY</span></span>
+          </a>
+          <p>Оператор комплексной безопасности: море, объект и цифра в одном периметре.</p>
+        </div>
+
+        <nav class="site-footer__col" aria-label="Разделы сайта">
+          <h2>Разделы</h2>
+          <a href="index.html">Главная</a>
+          <a href="about.html">О компании</a>
+          <a href="solutions.html">Решения</a>
+          <a href="cases.html">Кейсы</a>
+          <a href="advantages.html">Преимущества</a>
+          <a href="contacts.html">Контакты</a>
+        </nav>
+
+        <nav class="site-footer__col" aria-label="Направления">
+          <h2>Направления</h2>
+          <a href="solutions.html#port">Морская и портовая безопасность</a>
+          <a href="solutions.html#guard">Физическая охрана объектов</a>
+          <a href="solutions.html#monitoring">Мониторинг и реагирование 24/7</a>
+          <a href="solutions.html#digital">Корпоративная и цифровая безопасность</a>
+          <a href="solutions.html#audit">Аудит, обучение и комплаенс</a>
+        </nav>
+
+        <div class="site-footer__col site-footer__contacts">
+          <h2>Контакты</h2>
+          <a href="tel:+79000000000">+7 (900) 000-00-00</a>
+          <a href="mailto:hello@argosecurity.example">hello@argosecurity.example</a>
+          <p>Москва, Портовая набережная, 1, стр. 2</p>
+          <p>Штаб — круглосуточно</p>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> ARGOSECURITY. Все права защищены.</p>
+        <a href="privacy.html">Политика конфиденциальности</a>
+        <a class="site-footer__up" href="#top">Наверх <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
